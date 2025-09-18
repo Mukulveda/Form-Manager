@@ -1,0 +1,35 @@
+<h2 class="text-2xl font-semibold mb-4">Submit a New Form</h2>
+
+<form action="/forms" method="POST" class="space-y-4">
+  <div>
+    <label class="block font-medium">Name</label>
+    <input type="text" name="name" required 
+      placeholder="Enter your name"
+      class="w-full border px-3 py-2 rounded focus:ring focus:ring-blue-300">
+  </div>
+
+  <div>
+    <label class="block font-medium">Email</label>
+    <input type="email" name="email" required 
+      placeholder="Enter your email"
+      class="w-full border px-3 py-2 rounded focus:ring focus:ring-blue-300">
+  </div>
+
+  <div>
+    <label class="block font-medium">Phone</label>
+    <input type="text" name="phone" placeholder="Phone number"
+      class="w-full border px-3 py-2 rounded focus:ring focus:ring-blue-300">
+  </div>
+
+  <div>
+    <label class="block font-medium">Message</label>
+    <textarea name="message" rows="4" 
+      placeholder="Enter message"
+      class="w-full border px-3 py-2 rounded focus:ring focus:ring-blue-300"></textarea>
+  </div>
+
+  <button type="submit" 
+    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+    Submit
+  </button>
+</form>
